@@ -1,0 +1,973 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-08-21",
+  "filterDimensions": {
+    "pricingModel": ["free", "freemium", "paid", "inspiration", "saas"],
+    "tierId": ["free", "pro", "ultimate", "team", "enterprise", "plus", "all-access"],
+    "categories": [
+      "component-library",
+      "block-library",
+      "registry-aggregator",
+      "motion-effects",
+      "marketing-ui",
+      "dashboard-ui",
+      "ai-ui",
+      "mobile-ui",
+      "assets",
+      "backgrounds",
+      "inspiration",
+      "design-tool",
+      "icons"
+    ],
+    "contentTypes": [
+      "components",
+      "blocks",
+      "templates",
+      "patterns",
+      "icons",
+      "examples",
+      "shots",
+      "prompts",
+      "backgrounds",
+      "logos"
+    ],
+    "platforms": ["web", "mobile", "native", "figma"],
+    "stack": [
+      "react",
+      "nextjs",
+      "tailwind",
+      "motion",
+      "framer-motion",
+      "radix",
+      "base-ui",
+      "react-aria",
+      "nativewind",
+      "expo",
+      "typescript"
+    ],
+    "installMethods": [
+      "shadcn-cli",
+      "copy-paste",
+      "custom-cli",
+      "npm-package",
+      "ai-prompt",
+      "none-inspiration-only"
+    ],
+    "flags": ["openSource", "commercialUseFreeTier", "mcpSupport", "aiFeatures", "shadcnCompatible"]
+  },
+  "resources": [
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "aliases": ["shadcn", "ui.shadcn.com"],
+      "url": "https://ui.shadcn.com/docs/components",
+      "docsPath": "docs/shadcn/index.md",
+      "pricingModel": "free",
+      "license": "MIT",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["All UI primitives", "Blocks via registry", "Copy-paste source ownership"],
+          "limits": []
+        }
+      ],
+      "categories": ["component-library"],
+      "contentTypes": ["components", "blocks", "examples"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "radix", "base-ui", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": true,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["official", "primitives", "accessible"],
+      "pricingUrl": "https://ui.shadcn.com/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "shadcn-io",
+      "name": "shadcn.io",
+      "aliases": ["shadcn io"],
+      "url": "https://www.shadcn.io/",
+      "docsPath": "docs/shadcn-io/index.md",
+      "pricingModel": "freemium",
+      "license": "Mixed (free MIT-style + Pro license)",
+      "openSource": false,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free tier",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": [
+            "50 AI chat components",
+            "1,100+ component examples",
+            "200k+ icons search",
+            "30+ backgrounds & text effects",
+            "34 hooks, 60+ themes",
+            "220+ templates browse",
+            "DESIGN.md brand specs"
+          ],
+          "limits": ["Pro blocks require subscription", "MCP install requires Pro"]
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "cost": { "amount": 19, "currency": "USD", "period": "month", "note": "From ~$19/mo; Team/Org plans available" },
+          "includes": ["6,000+ blocks", "MCP server access", "Pro marketing blocks", "Curated hero/pricing/CTA sections"],
+          "limits": ["Commercial use rules vary by plan — see /license"]
+        }
+      ],
+      "categories": ["registry-aggregator", "block-library", "ai-ui", "icons"],
+      "contentTypes": ["components", "blocks", "templates", "examples", "icons", "prompts"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste", "ai-prompt"],
+      "mcpSupport": true,
+      "aiFeatures": true,
+      "shadcnCompatible": true,
+      "tags": ["unofficial", "blocks", "chatbot", "mcp"],
+      "pricingUrl": "https://www.shadcn.io/pricing",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "21st-dev",
+      "name": "21st.dev",
+      "aliases": ["21st", "twenty-first dev"],
+      "url": "https://21st.dev/",
+      "docsPath": "docs/21st-dev/index.md",
+      "pricingModel": "freemium",
+      "license": "Per-author / registry",
+      "openSource": false,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["Browse 12,000+ items", "Live previews", "2 copies/installs per day"],
+          "limits": ["2 component retrievals per day", "No 21st AI generation"]
+        },
+        {
+          "id": "pro",
+          "name": "Builder",
+          "cost": { "amount": 6, "currency": "USD", "period": "month", "note": "$6/mo yearly or $8/mo quarterly" },
+          "includes": ["Unlimited copies & CLI installs", "MCP unlimited retrieval"],
+          "limits": ["AI off by default"]
+        },
+        {
+          "id": "plus",
+          "name": "Builder + AI",
+          "cost": { "amount": 15, "currency": "USD", "period": "month", "note": "From $15/mo yearly with 500 AI credits" },
+          "includes": ["Multi-model AI generation", "500–2,000 monthly AI credits"],
+          "limits": []
+        },
+        {
+          "id": "team",
+          "name": "Team",
+          "cost": { "amount": 7.5, "currency": "USD", "period": "month", "note": "Per seat" },
+          "includes": ["Centralized billing", "Optional AI credits per seat"],
+          "limits": []
+        }
+      ],
+      "categories": ["registry-aggregator", "marketing-ui", "motion-effects"],
+      "contentTypes": ["components", "blocks", "templates", "prompts"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "typescript"],
+      "installMethods": ["shadcn-cli", "ai-prompt", "copy-paste"],
+      "mcpSupport": true,
+      "aiFeatures": true,
+      "shadcnCompatible": true,
+      "tags": ["community", "multi-author", "prompt-first"],
+      "pricingUrl": "https://21st.dev/pricing",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "reui",
+      "name": "ReUI",
+      "aliases": ["reui.io", "keenthemes reui"],
+      "url": "https://reui.io/docs",
+      "docsPath": "docs/reui/index.md",
+      "pricingModel": "freemium",
+      "license": "MIT (free) + paid license (Pro/Ultimate)",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["1,072+ component examples", "21 custom primitives (data-grid, kanban, gantt, etc.)", "Free MCP server & Agent Skills"],
+          "limits": ["100 MCP requests/day on free tier", "No Pro blocks/icons/templates"]
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "cost": { "amount": 249, "currency": "USD", "period": "one-time" },
+          "includes": ["518+ Pro blocks", "Dashboard & marketing layouts", "Lifetime updates"],
+          "limits": ["1 seat default"]
+        },
+        {
+          "id": "ultimate",
+          "name": "Ultimate",
+          "cost": { "amount": 499, "currency": "USD", "period": "one-time" },
+          "includes": ["Everything in Pro", "562 motion icons (4 styles)", "10 full-page templates"],
+          "limits": []
+        }
+      ],
+      "categories": ["component-library", "block-library", "dashboard-ui"],
+      "contentTypes": ["components", "blocks", "templates", "icons", "examples"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "radix", "base-ui", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": true,
+      "aiFeatures": true,
+      "shadcnCompatible": true,
+      "tags": ["dashboard", "data-grid", "kanban", "enterprise"],
+      "pricingUrl": "https://reui.io/pricing",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "untitled-ui",
+      "name": "Untitled UI",
+      "aliases": ["untitledui"],
+      "url": "https://www.untitledui.com/react/components",
+      "docsPath": "docs/untitledui/index.md",
+      "pricingModel": "freemium",
+      "license": "MIT (OSS) + separate PRO license",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["Base components (buttons, inputs, etc.)", "Many app UI & marketing sections", "CLI install", "React Aria + Tailwind v4"],
+          "limits": ["5k+ PRO components locked", "250+ page examples PRO only"]
+        },
+        {
+          "id": "pro",
+          "name": "React PRO",
+          "cost": { "amount": 349, "currency": "USD", "period": "one-time", "note": "From $349 solo; team tiers higher" },
+          "includes": ["5,000+ components & sections", "250+ dashboard/page examples", "Figma sync", "Lifetime updates"],
+          "limits": []
+        },
+        {
+          "id": "enterprise",
+          "name": "Enterprise",
+          "cost": { "amount": 0, "currency": "USD", "period": "one-time", "note": "Custom — SSO, private repo" },
+          "includes": ["SSO/SCIM", "Private GitHub", "EULA", "Onboarding support"],
+          "limits": ["Contact sales"]
+        }
+      ],
+      "categories": ["component-library", "marketing-ui", "dashboard-ui"],
+      "contentTypes": ["components", "blocks", "templates", "icons"],
+      "platforms": ["web", "figma"],
+      "stack": ["react", "tailwind", "react-aria", "typescript"],
+      "installMethods": ["custom-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["large-library", "accessible", "figma-sync"],
+      "pricingUrl": "https://www.untitledui.com/react",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "tailark",
+      "name": "Tailark",
+      "aliases": ["tailark blocks"],
+      "url": "https://tailark.com/",
+      "docsPath": "docs/tailark/index.md",
+      "pricingModel": "freemium",
+      "license": "MIT (OSS) + paid Pro license",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "OSS (Mist, Dusk, Veil)",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["@tailark-oss blocks & pages", "No API key required", "Radix + Base UI variants"],
+          "limits": ["No Quartz premium blocks/illustrations"]
+        },
+        {
+          "id": "pro",
+          "name": "Essentials",
+          "cost": { "amount": 249, "currency": "USD", "period": "one-time" },
+          "includes": ["All premium blocks", "Premium illustrations", "API key access"],
+          "limits": ["OSS pages only"]
+        },
+        {
+          "id": "ultimate",
+          "name": "Complete",
+          "cost": { "amount": 299, "currency": "USD", "period": "one-time" },
+          "includes": ["Everything in Essentials", "Full marketing pages (landing, blog, legal, etc.)"],
+          "limits": []
+        },
+        {
+          "id": "team",
+          "name": "Team",
+          "cost": { "amount": 499, "currency": "USD", "period": "one-time" },
+          "includes": ["10 team members", "Priority support"],
+          "limits": []
+        }
+      ],
+      "categories": ["block-library", "marketing-ui"],
+      "contentTypes": ["blocks", "templates"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "radix", "base-ui", "typescript"],
+      "installMethods": ["shadcn-cli"],
+      "mcpSupport": true,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["marketing", "hero", "pricing", "pages"],
+      "pricingUrl": "https://tailark.com/pricing",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "ui-layouts",
+      "name": "UI-Layouts",
+      "aliases": ["ui-layouts.com", "ui layouts"],
+      "url": "https://ui-layouts.com/",
+      "docsPath": "docs/ui-layouts/index.md",
+      "pricingModel": "freemium",
+      "license": "Mixed",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["100+ free blocks", "30+ components (globe, carousel, effects)", "shadcn registry integration"],
+          "limits": ["Premium blocks on Pro site"]
+        },
+        {
+          "id": "pro",
+          "name": "Pro Creator",
+          "cost": { "amount": 139, "currency": "USD", "period": "one-time" },
+          "includes": ["150+ premium blocks", "Template Studio builder", "1 template", "Commercial license"],
+          "limits": []
+        },
+        {
+          "id": "pro",
+          "name": "Forever Builder",
+          "cost": { "amount": 198, "currency": "USD", "period": "one-time" },
+          "includes": ["All 12 premium templates", "Lifetime updates", "Early access"],
+          "limits": []
+        },
+        {
+          "id": "team",
+          "name": "Team Forge",
+          "cost": { "amount": 449, "currency": "USD", "period": "one-time" },
+          "includes": ["15–25 team licenses", "Shared workspace"],
+          "limits": []
+        }
+      ],
+      "categories": ["component-library", "block-library", "motion-effects"],
+      "contentTypes": ["components", "blocks", "templates"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["3d", "r3f", "effects", "mouse-trail"],
+      "pricingUrl": "https://pro.ui-layouts.com/pricing",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "aceternity",
+      "name": "Aceternity UI",
+      "aliases": ["ui.aceternity.com", "aceternity ui"],
+      "url": "https://ui.aceternity.com/components/",
+      "docsPath": "docs/aceternity/index.md",
+      "pricingModel": "freemium",
+      "license": "Mixed",
+      "openSource": false,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free components",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["80+ individual free components", "Copy-paste React/Next.js", "Motion + Tailwind"],
+          "limits": ["Block collections marked 'Included with all-access'"]
+        },
+        {
+          "id": "all-access",
+          "name": "Annual All-Access",
+          "cost": { "amount": 249, "currency": "USD", "period": "year" },
+          "includes": ["200+ premium blocks", "12+ templates", "1 year updates"],
+          "limits": []
+        },
+        {
+          "id": "all-access",
+          "name": "Lifetime All-Access",
+          "cost": { "amount": 299, "currency": "USD", "period": "one-time" },
+          "includes": ["Lifetime updates", "Discord community", "All future releases"],
+          "limits": []
+        },
+        {
+          "id": "team",
+          "name": "Teams",
+          "cost": { "amount": 1990, "currency": "USD", "period": "one-time" },
+          "includes": ["10 team members", "Everything in Lifetime"],
+          "limits": []
+        }
+      ],
+      "categories": ["motion-effects", "marketing-ui", "block-library"],
+      "contentTypes": ["components", "blocks", "templates"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "motion", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["animated", "landing-page", "3d", "shaders"],
+      "pricingUrl": "https://ui.aceternity.com/pricing",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "magicui",
+      "name": "Magic UI",
+      "aliases": ["magicui.design"],
+      "url": "https://magicui.design/docs/components",
+      "docsPath": "docs/magicui/index.md",
+      "pricingModel": "freemium",
+      "license": "MIT (free) + Pro license",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["150+ animated components", "MIT license", "Commercial use"],
+          "limits": []
+        },
+        {
+          "id": "pro",
+          "name": "Magic UI Pro",
+          "cost": { "amount": 199, "currency": "USD", "period": "one-time" },
+          "includes": ["50+ page sections", "9+ landing templates", "Lifetime updates"],
+          "limits": ["No reselling raw code"]
+        }
+      ],
+      "categories": ["motion-effects", "marketing-ui", "component-library"],
+      "contentTypes": ["components", "blocks", "templates"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "motion", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["marquee", "text-effects", "device-mocks"],
+      "pricingUrl": "https://pro.magicui.design/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "animate-ui",
+      "name": "Animate UI",
+      "aliases": ["animate-ui.com"],
+      "url": "https://animate-ui.com/docs/components",
+      "docsPath": "docs/animate-ui/index.md",
+      "pricingModel": "free",
+      "license": "MIT",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["Animated primitives (Radix/Base/Headless)", "Buttons, backgrounds, community components"],
+          "limits": []
+        }
+      ],
+      "categories": ["motion-effects", "component-library"],
+      "contentTypes": ["components"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "motion", "radix", "base-ui", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["animated-primitives", "registry"],
+      "pricingUrl": "https://animate-ui.com/docs",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "animata",
+      "name": "Animata",
+      "aliases": ["animata.design"],
+      "url": "https://animata.design/components",
+      "docsPath": "docs/animata/index.md",
+      "pricingModel": "free",
+      "license": "MIT",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["155+ animated components", "19 categories", "Copy-paste + CLI"],
+          "limits": []
+        }
+      ],
+      "categories": ["motion-effects"],
+      "contentTypes": ["components", "patterns"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "typescript"],
+      "installMethods": ["copy-paste", "custom-cli"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["text-effects", "widgets", "not-full-library"],
+      "pricingUrl": "https://animata.design/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion Primitives",
+      "aliases": ["motion-primitives.com", "ibelick"],
+      "url": "https://motion-primitives.com/docs",
+      "docsPath": "docs/motion-primitives/index.md",
+      "pricingModel": "free",
+      "license": "Open source",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["~34 motion building blocks", "Text effects, carousels, progressive blur"],
+          "limits": []
+        }
+      ],
+      "categories": ["motion-effects"],
+      "contentTypes": ["components", "patterns"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "motion", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["primitives", "composable", "micro-interactions"],
+      "pricingUrl": "https://motion-primitives.com/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "cult-ui",
+      "name": "Cult UI",
+      "aliases": ["cult-ui.com", "cult ui"],
+      "url": "https://www.cult-ui.com/docs/components/",
+      "docsPath": "docs/cult-ui/index.md",
+      "pricingModel": "freemium",
+      "license": "MIT (OSS components) + Pro license",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["~20–36 motion components on registry", "Neumorph, texture, popover-form, etc."],
+          "limits": ["No Pro blocks/templates/full-stack patterns"]
+        },
+        {
+          "id": "pro",
+          "name": "Cult UI Pro",
+          "cost": { "amount": 129, "currency": "USD", "period": "one-time", "note": "Sale price; list ~$179–279" },
+          "includes": ["129 marketing blocks", "58+ components", "42 full-stack blocks", "10 Next.js templates", "Lifetime updates"],
+          "limits": []
+        }
+      ],
+      "categories": ["motion-effects", "component-library", "block-library", "ai-ui"],
+      "contentTypes": ["components", "blocks", "templates"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "motion", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": true,
+      "aiFeatures": true,
+      "shadcnCompatible": true,
+      "tags": ["neumorph", "dynamic-island", "full-stack"],
+      "pricingUrl": "https://pro.cult-ui.com/pricing",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "smoothui",
+      "name": "Smooth UI",
+      "aliases": ["smoothui.dev", "smooth ui"],
+      "url": "https://smoothui.dev/",
+      "docsPath": "docs/smoothui/index.md",
+      "pricingModel": "free",
+      "license": "Open source",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Registry",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["130+ animated components", "34+ blocks", "Official @smoothui shadcn registry", "MCP compatible"],
+          "limits": []
+        }
+      ],
+      "categories": ["motion-effects", "component-library", "block-library"],
+      "contentTypes": ["components", "blocks"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "motion", "typescript"],
+      "installMethods": ["shadcn-cli", "custom-cli", "copy-paste"],
+      "mcpSupport": true,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["extends-shadcn", "magnetic-button", "dynamic-island"],
+      "pricingUrl": "https://smoothui.dev/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "kokonutui",
+      "name": "Kokonut UI",
+      "aliases": ["kokonutui.com", "coconut ui", "coconut-ui"],
+      "url": "https://kokonutui.com/",
+      "docsPath": "docs/kokonutui/index.md",
+      "pricingModel": "freemium",
+      "license": "Open source (free) + Pro license",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["100+ OSS components", "@kokonutui registry", "Tailwind v4 + Motion"],
+          "limits": ["Premium templates on Pro"]
+        },
+        {
+          "id": "pro",
+          "name": "Kokonut UI Pro",
+          "cost": { "amount": 119, "currency": "USD", "period": "one-time", "note": "Often $119–139 lifetime" },
+          "includes": ["70+ premium components", "5–8 full templates", "Lifetime updates"],
+          "limits": []
+        }
+      ],
+      "categories": ["motion-effects", "component-library"],
+      "contentTypes": ["components", "templates"],
+      "platforms": ["web"],
+      "stack": ["react", "nextjs", "tailwind", "motion", "typescript"],
+      "installMethods": ["shadcn-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["particle-button", "vercel-oss"],
+      "pricingUrl": "https://kokonutui.pro/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "cuicui",
+      "name": "CuiCui",
+      "aliases": ["cuicui.day"],
+      "url": "https://cuicui.day/application-ui",
+      "docsPath": "docs/cuicui/index.md",
+      "pricingModel": "free",
+      "license": "Open source",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["Common UI", "Application UI", "Marketing UI variants"],
+          "limits": []
+        }
+      ],
+      "categories": ["component-library", "marketing-ui", "motion-effects"],
+      "contentTypes": ["components", "patterns"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "typescript"],
+      "installMethods": ["copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["animated", "variants"],
+      "pricingUrl": "https://cuicui.day/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "luxeui",
+      "name": "Luxe UI",
+      "aliases": ["luxeui.com", "luxe ui"],
+      "url": "https://www.luxeui.com/",
+      "docsPath": "docs/luxeui/index.md",
+      "pricingModel": "free",
+      "license": "MIT",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["~12 v2 components with variants", "Luxe CLI (npx luxe add)"],
+          "limits": []
+        }
+      ],
+      "categories": ["component-library", "motion-effects"],
+      "contentTypes": ["components"],
+      "platforms": ["web"],
+      "stack": ["react", "tailwind", "motion", "radix", "typescript"],
+      "installMethods": ["custom-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["elegant", "variant-props"],
+      "pricingUrl": "https://www.luxeui.com/ui/installation",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "react-native-reusables",
+      "name": "React Native Reusables",
+      "aliases": ["rnr", "reactnativereusables"],
+      "url": "https://reactnativereusables.com/",
+      "docsPath": "docs/react-native-reusables/index.md",
+      "pricingModel": "free",
+      "license": "MIT",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free / Open Source",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["35+ universal components", "Auth blocks", "NativeWind/Uniwind"],
+          "limits": []
+        }
+      ],
+      "categories": ["mobile-ui", "component-library"],
+      "contentTypes": ["components", "blocks"],
+      "platforms": ["mobile", "native", "web"],
+      "stack": ["react", "expo", "nativewind", "typescript"],
+      "installMethods": ["custom-cli", "copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": true,
+      "tags": ["shadcn-port", "expo", "cross-platform"],
+      "pricingUrl": "https://reactnativereusables.com/docs",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "svgl",
+      "name": "SVGL",
+      "aliases": ["svgl.app"],
+      "url": "https://svgl.app/",
+      "docsPath": "docs/svgl/index.md",
+      "pricingModel": "free",
+      "license": "Per-logo / open catalog",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["665+ brand SVG logos", "Copy SVG", "Search & sort"],
+          "limits": []
+        }
+      ],
+      "categories": ["assets", "icons"],
+      "contentTypes": ["logos"],
+      "platforms": ["web", "figma"],
+      "stack": [],
+      "installMethods": ["copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["brand-logos", "svg"],
+      "pricingUrl": "https://svgl.app/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "uiverse",
+      "name": "Uiverse",
+      "aliases": ["uiverse.io"],
+      "url": "https://uiverse.io/",
+      "docsPath": "docs/uiverse/index.md",
+      "pricingModel": "free",
+      "license": "Community / free commercial",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["7,400+ UI elements", "HTML/CSS/Tailwind/React/Figma export"],
+          "limits": ["Quality varies by author"]
+        }
+      ],
+      "categories": ["assets"],
+      "contentTypes": ["components", "patterns"],
+      "platforms": ["web", "figma"],
+      "stack": ["html", "css", "tailwind", "react"],
+      "installMethods": ["copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["community", "buttons", "loaders", "glassmorphism"],
+      "pricingUrl": "https://uiverse.io/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "patterncraft",
+      "name": "PatternCraft",
+      "aliases": ["patterncraft.fun", "pattern craft"],
+      "url": "https://patterncraft.fun/",
+      "docsPath": "docs/patterncraft/index.md",
+      "pricingModel": "free",
+      "license": "MIT",
+      "openSource": true,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["100+ CSS/Tailwind background patterns", "One-click copy"],
+          "limits": []
+        }
+      ],
+      "categories": ["backgrounds", "assets"],
+      "contentTypes": ["backgrounds", "patterns"],
+      "platforms": ["web"],
+      "stack": ["css", "tailwind"],
+      "installMethods": ["copy-paste"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["gradients", "grid", "noise"],
+      "pricingUrl": "https://patterncraft.fun/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "60fps",
+      "name": "60fps",
+      "aliases": ["60fps.design"],
+      "url": "https://60fps.design/",
+      "docsPath": "docs/60fps/index.md",
+      "pricingModel": "inspiration",
+      "license": "Reference only",
+      "openSource": false,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free browse",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["2,000+ animation shots", "475 apps", "Filter by interaction type", "MCP docs"],
+          "limits": ["No copy-paste code — inspiration only"]
+        }
+      ],
+      "categories": ["inspiration"],
+      "contentTypes": ["shots"],
+      "platforms": ["web", "mobile"],
+      "stack": [],
+      "installMethods": ["none-inspiration-only"],
+      "mcpSupport": true,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["motion-reference", "ios", "micro-interactions"],
+      "pricingUrl": "https://60fps.design/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "cta-gallery",
+      "name": "CTA.gallery",
+      "aliases": ["cta.gallery"],
+      "url": "https://cta.gallery/",
+      "docsPath": "docs/cta-gallery/index.md",
+      "pricingModel": "inspiration",
+      "license": "Reference only",
+      "openSource": false,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free browse",
+          "cost": { "amount": 0, "currency": "USD", "period": "forever" },
+          "includes": ["Curated CTA gallery", "Filter by industry & mode", "Submit CTAs"],
+          "limits": ["No code — design inspiration"]
+        }
+      ],
+      "categories": ["inspiration", "marketing-ui"],
+      "contentTypes": ["shots", "patterns"],
+      "platforms": ["web"],
+      "stack": [],
+      "installMethods": ["none-inspiration-only"],
+      "mcpSupport": false,
+      "aiFeatures": false,
+      "shadcnCompatible": false,
+      "tags": ["cta", "conversion", "marketing"],
+      "pricingUrl": "https://cta.gallery/",
+      "lastVerified": "2026-08-21"
+    },
+    {
+      "id": "banani",
+      "name": "Banani",
+      "aliases": ["banani.co", "banani ai"],
+      "url": "https://www.banani.co/",
+      "docsPath": "docs/banani/index.md",
+      "pricingModel": "saas",
+      "license": "SaaS ToS",
+      "openSource": false,
+      "commercialUseFreeTier": true,
+      "tiers": [
+        {
+          "id": "free",
+          "name": "Free",
+          "cost": { "amount": 0, "currency": "USD", "period": "month" },
+          "includes": ["AI UI generation", "Private projects", "12–20 monthly credits", "3–5 daily refills"],
+          "limits": ["Limited Figma export on free", "No code/MCP export on free"]
+        },
+        {
+          "id": "plus",
+          "name": "Plus",
+          "cost": { "amount": 12, "currency": "USD", "period": "month", "note": "$12/mo yearly billing" },
+          "includes": ["100 monthly credits", "Unlimited Figma export", "Code/MCP export", "3× speed"],
+          "limits": []
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "cost": { "amount": 30, "currency": "USD", "period": "month", "note": "$30/mo yearly billing" },
+          "includes": ["Unlimited credits", "Highest speed", "Priority support"],
+          "limits": []
+        },
+        {
+          "id": "enterprise",
+          "name": "Enterprise",
+          "cost": { "amount": 0, "currency": "USD", "period": "month", "note": "Custom pricing" },
+          "includes": ["SSO", "Custom AI models", "Design system import"],
+          "limits": ["Contact sales"]
+        }
+      ],
+      "categories": ["design-tool", "ai-ui"],
+      "contentTypes": ["templates", "prompts"],
+      "platforms": ["web", "figma"],
+      "stack": [],
+      "installMethods": ["ai-prompt"],
+      "mcpSupport": true,
+      "aiFeatures": true,
+      "shadcnCompatible": false,
+      "tags": ["wireframe", "prototype", "figma-export", "html-export"],
+      "pricingUrl": "https://www.banani.co/pricing",
+      "lastVerified": "2026-08-21"
+    }
+  ]
+}
